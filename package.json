@@ -1,0 +1,24 @@
+{
+  "name": "dct-token",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node check.mjs",
+    "compile": "node build.mjs"
+  },
+  "overrides": {
+    "solc": {
+      "tmp": "0.2.7"
+    }
+  },
+  "dependencies": {
+    "@ethereumjs/util": "10.2.0",
+    "@ethereumjs/vm": "10.2.0",
+    "@openzeppelin/contracts": "5.6.1",
+    "ethers": "6.18.0",
+    "solc": "0.8.24"
+  },
+  "engines": {
+    "node": ">=24.2.0"
+  }
+}
